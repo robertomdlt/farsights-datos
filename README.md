@@ -10,6 +10,8 @@ de servidores saturados: una carpeta por capa. Se sirven a la app a través de G
 | `pois/v1/` | Refugios, abrigos, fuentes y manantiales | Todo el mundo | 1° | 9/11/2026 |
 | `buildings/v1/` | Edificios | España, Portugal, Andorra y Canarias | 0,05° | 9/11/2026 |
 | `parkings/v1/` | Aparcamientos | España, Portugal, Andorra y Canarias, con el lado francés del Pirineo y Marruecos | 0,25° | 21/12/2026 |
+| `water/v1/` | Ríos, arroyos, canales, lagos y embalses | España, Portugal, Andorra y Canarias, con el lado francés del Pirineo y Marruecos | 0,1° (`near/`) y 0,25° (`far/`) | 21/12/2026 |
+| `towns/v1/` | Zonas urbanizadas (`landuse` residencial, comercial, industrial y de tiendas) | España, Portugal, Andorra y Canarias, con el lado francés del Pirineo y Marruecos | 0,1° (`near/`) y 0,25° (`far/`) | 21/12/2026 |
 
 Cada carpeta lleva un `index.json` con la versión, la fecha de generación y la lista de cuadrículas, y un fichero por
 cuadrícula. Una cuadrícula cubierta sin nada es una lista vacía (o un fichero sin elementos). Solo hay ficheros para las
@@ -59,6 +61,16 @@ una lista; cada aparcamiento lleva:
 - `a`, `o` latitud y longitud (~1 m); en una vía o una relación, el centro de su recuadro
 - `n` nombre y `l` nombres en otros idiomas que difieren de `n` (opcionales)
 - `c` plazas (opcional), `f` 1 de pago / 0 gratis (sin `f`, no se sabe)
+
+## `water/v1/` y `towns/v1/`
+
+Ríos, arroyos, canales, lagos y embalses (`water/`) y zonas urbanizadas (`towns/`), en dos niveles de detalle:
+
+- `near/`: completo, en cuadrículas de 0,1°. `<i>_<j>.bin` con `i = floor(lat × 10)` y `j = floor(lon × 10)`.
+- `far/`: simplificado a 10 m, sin arroyos ni formas de menos de 20 m, en cuadrículas de 0,25° (`× 4`).
+
+Formato binario compacto, descrito en `scripts/osm-shapes.mjs` del repositorio de la app. Cada forma va entera en todas las
+cuadrículas que toca, con su id de OpenStreetMap: al juntar varias hay que quitar las repetidas.
 
 ## Licencia
 
