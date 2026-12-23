@@ -12,6 +12,7 @@ de servidores saturados: una carpeta por capa. Se sirven a la app a través de G
 | `parkings/v1/` | Aparcamientos | España, Portugal, Andorra y Canarias, con el lado francés del Pirineo y Marruecos | 0,25° | 21/12/2026 |
 | `water/v1/` | Ríos, arroyos, canales, lagos y embalses | España, Portugal, Andorra y Canarias, con el lado francés del Pirineo y Marruecos | 0,1° (`near/`) y 0,25° (`far/`) | 21/12/2026 |
 | `towns/v1/` | Zonas urbanizadas (`landuse` residencial, comercial, industrial y de tiendas) | España, Portugal, Andorra y Canarias, con el lado francés del Pirineo y Marruecos | 0,1° (`near/`) y 0,25° (`far/`) | 21/12/2026 |
+| `ski/v1/` | Estaciones de esquí: pistas, remontes, relieve e imagen ([detalle](ski/README.md)) | España | Una estación por fichero | 21/12/2026 |
 
 Cada carpeta lleva un `index.json` con la versión, la fecha de generación y la lista de cuadrículas, y un fichero por
 cuadrícula. Una cuadrícula cubierta sin nada es una lista vacía (o un fichero sin elementos). Solo hay ficheros para las
