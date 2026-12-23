@@ -15,5 +15,6 @@ El formato completo y cómo se genera: `docs/pistas-esqui/datos.md` del reposito
 
 - Pistas, remontes y servicios: © colaboradores de OpenStreetMap, [ODbL](https://opendatacommons.org/licenses/odbl/).
 - Relieve, reunido por [Mapterhorn](https://mapterhorn.com/attribution): MDT del Instituto Geográfico Nacional (CC BY 4.0
-  scne.es) y, en la frontera, RGE ALTI / LiDAR HD del IGN de Francia (Licence Ouverte 2.0). Cada estación lleva el suyo en
+  scne.es) en España, RGE ALTI / LiDAR HD del IGN de Francia (Licence Ouverte 2.0) y Copernicus DEM GLO-30 (© DLR, Airbus ·
+  UE/ESA) en Andorra. Cada estación lleva el suyo en
   `reliefCredit`.
